@@ -6,7 +6,9 @@
 
 ## 1. Team Logo
 
-[//]: # "d"
+[//]: # "Dele una identidad a su equipo, diseñe un logo que represente a su equipo. Coloque en este espacio el logo de su equipo, no importa si el logo no tiene nada que ver con su proyecto. Lea el siguiente texto para que entienda que tipo de logo esperamos. 
+
+COMMUNICATE TEAM PRESENCE"
 
 ## 2. Definitive verbal model
 
