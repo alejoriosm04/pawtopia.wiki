@@ -1,6 +1,8 @@
 ## Table of Contents
 - [1. Team Logo](#1-team-logo)
 - [2. Definitive verbal model](#2-definitive-verbal-model)
+- [3. Class Diagram](#3-class-diagram)
+- [4. Architecture Diagram](#4-architecture-diagram)
 
 ---
 
