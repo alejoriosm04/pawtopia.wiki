@@ -1,1 +1,1 @@
-## GitHub Workflow Guidelines
+## GitHub Repository Workflow Guidelines
