@@ -2,5 +2,6 @@
 1. [[Deliverable 1]]
 
 ## Documentation
-1. [[Programming Style Guide]]
-2. [[Programming Rules]]
+1. [[About]]
+2. [[Programming Style Guide]]
+3. [[Programming Rules]]
