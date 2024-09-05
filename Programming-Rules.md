@@ -23,12 +23,12 @@ To maintain consistency and clarity, follow this branch naming format: `<github-
    - When a feature/bugfix is ready, open a pull request (PR) to merge it into `dev`. The team will review, run tests, and ensure code quality.
    - Once all features are integrated and tested in `dev`, a final merge is done from `dev` to `main`.
 
-## Commit Best Practices
+### Commit Best Practices
 
-### Small, Atomic Commits:
+#### Small, Atomic Commits:
 Each commit should focus on a single task or change. Avoid bundling multiple unrelated changes into one commit.
 
-### Commit Message Structure:
+#### Commit Message Structure:
 
 - Use prefixes to indicate the type of change, followed by a clear description of the action.
 - **Commit types (prefixes)**:
@@ -40,16 +40,16 @@ Each commit should focus on a single task or change. Avoid bundling multiple unr
   - `test:` for adding or correcting tests.
   - `chore:` for maintenance tasks like updating dependencies or build processes.
 
-#### Message Format:
+##### Message Format:
 
    ```bash
    <type>: <action>
    ```
 
-#### Example:
+##### Example:
 - `fix: Resolve cart total calculation issue`
 - `feat: Add user login functionality`
 - `refactor: Update login logic for better readability`
 
-#### Use Imperative Mood:
+##### Use Imperative Mood:
 - Example format: `<verb>: <action>`. Use a present-tense verb to describe what the commit does.
