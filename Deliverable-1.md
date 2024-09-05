@@ -1,1 +1,26 @@
-Coming soon!
+## Table of Contents
+- [1. Team Logo](#1-team-logo)
+- [2. Definitive verbal model](#2-definitive-verbal-model)
+
+---
+
+## 1. Team Logo
+
+[//]: # "<Dele una identidad a su equipo, diseñe un logo que represente a su equipo. Coloque en este espacio el logo de su equipo (no importa si el logo no tiene nada que ver con su proyecto). Lea el siguiente texto para que entienda que tipo de logo esperamos. >
+
+COMMUNICATE TEAM PRESENCE
+Great project teams have a distinct personality. People look forward to meetings with them, because they know that they’ll see a well-prepared performance that makes everyone feel good. The documentation they produce is crisp, accurate, and consistent. The team speaks with one voice.
+There is a simple marketing trick that helps teams communicate as one: generate a brand. When you start a project, come up with a name for it, ideally something off-the-wall. (In the past, we’ve named projects after things such as killer parrots that prey on sheep, optical illusions, gerbils, cartoon characters, and mythical cities.) Spend 30 minutes coming up with a zany logo, and use it. Use your team’s name liberally when talking with people. It sounds silly, but it gives your team an identity to build on, and the world something memorable to associate with your work.
+"
+
+## 2. Definitive verbal model
+
+[//]: # "Explique en qué consiste el proyecto que pretende realizar, defina el alcance del proyecto, los actores involucrados y el beneficio de la propuesta que se presentará"
+
+## 3. Class Diagram
+
+[//]: # "Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas."
+
+## 4. Architecture Diagram
+
+[//]: # "Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama"
