@@ -1,1 +1,3 @@
-Coming soon!
+## Laravel Pint
+
+## GitHub Workflow Guidelines
