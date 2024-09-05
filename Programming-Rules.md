@@ -1,1 +1,1 @@
-Welcome to the PetStore wiki! Navigate using the sidebar ➡️.
+## GitHub Workflow Guidelines
