@@ -1,1 +1,1 @@
-Coming soon!
+Welcome to the PetStore wiki! Navigate using the sidebar ➡️.
