@@ -1,1 +1,1 @@
-Welcome to the pet-store-project wiki! Navigate using the sidebar ➡️.
+Welcome to the Pawtopia wiki! Navigate using the sidebar ➡️.
