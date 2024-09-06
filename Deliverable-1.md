@@ -17,6 +17,28 @@ There is a simple marketing trick that helps teams communicate as one: generate 
 
 [//]: # "Explique en qué consiste el proyecto que pretende realizar, defina el alcance del proyecto, los actores involucrados y el beneficio de la propuesta que se presentará"
 
+### 2.1. Project Overview
+
+The project aims to develop an online store called Pawtopia, specializing in personalized products for pets. The platform will provide a wide range of items, including food, toys, medicines, and specialized products, tailored to meet the unique needs of pets.
+
+### 2.2. Project Scope
+
+The platform will:
+
+- Offer a variety of personalized pet products.
+- Include an interactive section where pet owners can register their pet’s health and specific traits to receive tailored product recommendations.
+
+### 2.3. Involved Actors
+
+- **Pet Owners:** Primary users of the platform, benefiting from personalized recommendations and easy access to pet care products.
+- **Product Suppliers:** Offering a wide selection of products to a niche market.
+- **Internal Team:** Comprising developers, designers, and pet experts, responsible for ensuring the platform’s functionality, user experience, and security.
+
+### 2.4. Benefits of the proposal
+
+- Pet owners will enjoy a seamless shopping experience with customized product suggestions to optimize their pets' care.
+- **Pawtopia** will establish itself as a leader in the pet products industry by providing a unique, personalized shopping experience.
+
 ## 3. Class Diagram
 
 [//]: # "Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas."
