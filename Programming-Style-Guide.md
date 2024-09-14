@@ -1,6 +1,6 @@
 ## Laravel Pint
 
-**Laravel Pint** is a code formatting tool for Laravel projects, designed to ensure your PHP code adheres to specific style guidelines. It is built on **PHP CS Fixer** and follows **PSR-12** coding standards, which are widely accepted in the PHP community. These rules ensure consistency in code style and structure.
+**Laravel Pint** is a code formatting tool for Laravel projects, designed to ensure your PHP code adheres to specific style guidelines. It is built on **PHP CS Fixer** and follows [**PSR-12**](https://www.php-fig.org/psr/psr-1/) coding standards, which are widely accepted in the PHP community. These rules ensure consistency in code style and structure.
 
 ### Purpose of Laravel Pint:
 - **Code formatting**: Automatically adjusts your code to follow Laravel's style conventions.
