@@ -47,6 +47,8 @@ The platform will:
 
 [//]: # "Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas."
 
+![class-diagram-pawtopia](https://github.com/user-attachments/assets/7bdf1b6a-7a66-4951-9c89-7af5f2a25043)
+
 ## 4. Architecture Diagram
 
 [//]: # "Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama"
