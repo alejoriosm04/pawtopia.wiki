@@ -56,6 +56,8 @@ Each commit should focus on a single task or change. Avoid bundling multiple unr
 ##### Use Imperative Mood:
 - Example format: `<verb>: <action>`. Use a present-tense verb to describe what the commit does.
 
+## Laravel Project Style Guide
+
 ### Controllers
 - **Return and parameter types**: Every method must declare return types, and parameters must specify their data types.
 - **No `echo` or `dd()`**: Avoid using `echo` or `dd()` inside controller methods.
