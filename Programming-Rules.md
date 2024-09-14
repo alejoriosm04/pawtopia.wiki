@@ -88,8 +88,8 @@ Each commit should focus on a single task or change. Avoid bundling multiple unr
 
 ### Views
 - **Blade templating**: Use `.blade.php` for all views. Avoid using raw PHP tags.
-- **Getters**: Access object attributes via getters, e.g., `$plant->getId()`.
-- **Partials**: Place common UI components like navbar, footer, and sidebar in the `partials` folder.
+- **Getters**: Access object attributes via getters, e.g., `$pet->getId()`.
+- **Partials**: Place common UI components like navbar, footer, and sidebar in the `layouts` folder.
 - **Layouts**: All views should extend `layouts.app`, except for admin views, which extend `layouts.admin`.
 - **CSS**: Admin-specific styles belong in `admin.css`, and application-wide styles in `app.css`.
 - **Use translations**: Display text using the `lang` function, except when content is extracted from a variable.
@@ -101,3 +101,11 @@ Each commit should focus on a single task or change. Avoid bundling multiple unr
 - **Route grouping**: Organize route groups into separate files.
 - **Simple URIs**: Use clear, concise, and descriptive URIs.
 - **Consistent naming**: Ensure route and method names align for readability.
+
+Here’s a simple example of Laravel routes:
+  ```php
+    Route::get('/home', 'App\Http\Controllers\HomeController@index')->name('home.index');
+    Route::post('/login', 'App\Http\Controllers\AuthController@login')->name('auth.login');
+    Route::get('/products/{id}', 'App\Http\Controllers\ProductController@show')->name('product.show');
+  ``` 
+This format uses string-based controller references.
