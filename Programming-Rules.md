@@ -98,7 +98,6 @@ Each commit should focus on a single task or change. Avoid bundling multiple unr
 ### Routes
 - **Named routes**: Always use named routes to refer to them within views or controllers.
 - **Controller association**: Each route must correspond to a controller method.
-- **Route grouping**: Organize route groups into separate files.
 - **Simple URIs**: Use clear, concise, and descriptive URIs.
 - **Consistent naming**: Ensure route and method names align for readability.
 
