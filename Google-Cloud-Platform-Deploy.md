@@ -11,7 +11,7 @@ Navigate to the directory using:
 cd /var/www/html/pawtopia
 ```
 
-To automatically update all dependencies and repository changes, run the following script:
+To automatically update all dependencies and repository changes, run the following script inside the main folder of the project:
 ```bash
 sh deploy.sh
 ```
