@@ -47,7 +47,6 @@ The platform will:
 
 [//]: # "Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas."
 
-![class-diagram-pawtopia](https://github.com/user-attachments/assets/7bdf1b6a-7a66-4951-9c89-7af5f2a25043)
 
 ## 4. Architecture Diagram
 
