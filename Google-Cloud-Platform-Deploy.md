@@ -11,6 +11,9 @@ Navigate to the directory using:
 cd /var/www/html/pawtopia
 ```
 
-To automatically update all dependencies and repository changes, run the `deploy.sh` script.
+To automatically update all dependencies and repository changes, run the following script:
+```bash
+sh deploy.sh
+```
 
 A free subdomain was acquired using NO-IP, called **pawtopia.sytes.net**, and an SSL certificate was generated to enable HTTPS via Certbot. You can find the instructions for setting up the SSL certificate here: [Certbot Instructions](https://certbot.eff.org/instructions?ws=apache&os=pip&tab=standard).
