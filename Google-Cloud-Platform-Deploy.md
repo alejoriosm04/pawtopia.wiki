@@ -16,4 +16,4 @@ To automatically update all dependencies and repository changes, run the followi
 sh deploy.sh
 ```
 
-A free subdomain was acquired using NO-IP, called **pawtopia.sytes.net**, and an SSL certificate was generated to enable HTTPS via Certbot. You can find the instructions for setting up the SSL certificate here: [Certbot Instructions](https://certbot.eff.org/instructions?ws=apache&os=pip&tab=standard).
+> A free subdomain was acquired using NO-IP, called **pawtopia.sytes.net**, and an SSL certificate was generated to enable HTTPS via Certbot. You can find the instructions for setting up the SSL certificate here: [Certbot Instructions](https://certbot.eff.org/instructions?ws=apache&os=pip&tab=standard).
