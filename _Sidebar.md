@@ -6,3 +6,4 @@
 2. [[Programming Rules]]
 3. [[Interesting Features]]
 4. [[Screenshots]]
+5. [[Google Cloud Platform Deploy]]
