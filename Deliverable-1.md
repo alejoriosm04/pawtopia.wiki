@@ -17,6 +17,8 @@ COMMUNICATE TEAM PRESENCE;
 Great project teams have a distinct personality. People look forward to meetings with them, because they know that they’ll see a well-prepared performance that makes everyone feel good. The documentation they produce is crisp, accurate, and consistent. The team speaks with one voice.;
 There is a simple marketing trick that helps teams communicate as one: generate a brand. When you start a project, come up with a name for it, ideally something off-the-wall. (In the past, we’ve named projects after things such as killer parrots that prey on sheep, optical illusions, gerbils, cartoon characters, and mythical cities.) Spend 30 minutes coming up with a zany logo, and use it. Use your team’s name liberally when talking with people. It sounds silly, but it gives your team an identity to build on, and the world something memorable to associate with your work."
 
+![UI Kit Pawtopia](https://github.com/user-attachments/assets/1ba31093-0d5d-423a-af4d-5355915e7dcb)
+
 ## 2. Definitive verbal model
 
 [//]: # "Explique en qué consiste el proyecto que pretende realizar, defina el alcance del proyecto, los actores involucrados y el beneficio de la propuesta que se presentará"
