@@ -49,7 +49,7 @@ The platform will:
 
 [//]: # "Desarrolle el diagrama de clases del proyecto – este diagrama de clases se enfocará en el dominio de la aplicación (elementos del negocio). Enfóquese en los modelos, olvídese de los controladores, u otras clases adicionales programadas."
 
-![class-diagram](https://github.com/user-attachments/assets/283fe71b-29bb-4bad-bf6a-f54cc541f5b9)
+![class-diagram (1)](https://github.com/user-attachments/assets/320abf39-84b5-4ef7-b312-93e9c0653c59)
 
 ## 4. Architecture Diagram
 
