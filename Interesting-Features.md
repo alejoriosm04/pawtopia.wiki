@@ -23,3 +23,7 @@ Enables users to filter products that contain a specific brand name within the p
 ### Favorites list for products
 
 Users can add products to a favorites list, allowing them to save items for future purchases or quick reference.
+
+- `UserController.php (line 131 -144).`
+- `Services/FavoriteService.php (all file).`
+- `In multiple views you can access to the favorite list from the navbar`
