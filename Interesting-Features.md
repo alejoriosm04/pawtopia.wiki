@@ -10,8 +10,8 @@ Automatically generates a PDF of the sales invoice once a purchase is completed,
 
 Offers personalized product recommendations based on the user’s pet type. This can include popular or suitable products according to the pet's species, brand, or category.
 
-- PetController.php (line 129 - 149).
-- pet/recommendations.blade.php (all file).
+- `PetController.php (line 129 - 149).`
+- `pet/recommendations.blade.php (all file).`
 
 ### Filter products by the brand name contained in the product name
 
