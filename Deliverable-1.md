@@ -54,3 +54,5 @@ The platform will:
 ## 4. Architecture Diagram
 
 [//]: # "Desarrolle un diagrama de la arquitectura MVC del proyecto, enfóquese en la relación entre los clientes y el servidor, y especifique claramente las capas MVC en el diagrama"
+
+![Pawtopia Architecture Diagram drawio (4)](https://github.com/user-attachments/assets/67e43bac-887d-4c4f-929a-ee681f314a76)
