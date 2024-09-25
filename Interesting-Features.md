@@ -2,10 +2,6 @@
 
 Allows users to filter products based on a specific category (e.g., food, toys) and related species (e.g., dogs, cats). This helps users find suitable products for their pet more efficiently.
 
-### Generate PDF of sales invoice
-
-Automatically generates a PDF of the sales invoice once a purchase is completed, providing a detailed summary of the purchased products, prices, and transaction details.
-
 ### Generate recommendations for each pet
 
 Offers personalized product recommendations based on the user’s pet type. This can include popular or suitable products according to the pet's species, brand, or category.
