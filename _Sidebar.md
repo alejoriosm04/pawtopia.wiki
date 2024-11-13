@@ -4,6 +4,7 @@
 ## Documentation
 1. [[Programming Style Guide]]
 2. [[Programming Rules]]
-3. [[Interesting Features]]
-4. [[Screenshots]]
-5. [[Google Cloud Platform Deploy]]
+3. [[GitHub Repository Workflow Guidelines]]
+4. [[Interesting Features]]
+5. [[Screenshots]]
+6. [[Google Cloud Platform Deploy]]
