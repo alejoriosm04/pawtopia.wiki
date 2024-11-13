@@ -1,5 +1,6 @@
 ## Deliverables
 1. [[Deliverable 1]]
+2. [[Deliverable 2]]
 
 ## Documentation
 1. [[Programming Style Guide]]
