@@ -1,19 +1,32 @@
 The application was deployed on a GCP instance.
 
-To manage and configure the instance, the development team was invited to the project "Top Espec Ing Software 2024-2." They can access it via **Compute Engine -> VM Instances**, and select the instance named **pawtopia-project**. Please follow the tutorial on running an instance in GCP for further instructions.
+To run the project at the root of the instance, we defined a specific `Dockerfile` to build a custom image for the application. 
 
-![image](https://github.com/user-attachments/assets/edfb105a-83c0-4889-9f87-069df2611232)
+Here is the `Dockerfile` used:
 
+```Dockerfile
+FROM php:8.3.11-apache
+RUN apt-get update -y && apt-get install -y openssl zip unzip git
+RUN docker-php-ext-install pdo_mysql
+RUN curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+COPY . /var/www/html
+RUN sed -i 's|/var/www/html|/var/www/html/public|g' /etc/apache2/sites-available/000-default.conf
+COPY ./public/.htaccess /var/www/html/public/.htaccess
+WORKDIR /var/www/html
+RUN composer install \
+    --ignore-platform-reqs \
+    --no-interaction \
+    --no-plugins \
+    --no-scripts \
+    --prefer-dist
 
-Once logged into the machine, the project is located at `/var/www/html/pawtopia`.
-Navigate to the directory using:  
-```bash
-cd /var/www/html/pawtopia
+RUN php artisan key:generate
+RUN php artisan migrate
+RUN chmod -R 777 storage
+RUN a2enmod rewrite
+RUN service apache2 restart
 ```
 
-To automatically update all dependencies and repository changes, run the following script inside the main folder of the project:
-```bash
-sh deploy.sh
-```
+> A free subdomain was acquired using NO-IP, called **pawtopia.sytes.net**, and an SSL certificate was generated to enable HTTPS via Certbot. You can find instructions for setting up the SSL certificate here: [Certbot Instructions](https://certbot.eff.org/instructions?ws=apache&os=pip&tab=standard).
 
-> A free subdomain was acquired using NO-IP, called **pawtopia.sytes.net**, and an SSL certificate was generated to enable HTTPS via Certbot. You can find the instructions for setting up the SSL certificate here: [Certbot Instructions](https://certbot.eff.org/instructions?ws=apache&os=pip&tab=standard).
+Currently, we do not have an automated script for updating dependencies or applying repository changes, so these steps need to be done manually.
