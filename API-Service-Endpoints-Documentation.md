@@ -1,13 +1,13 @@
 
-# API Documentation
+## API Documentation
 
-## Introduction
+### Introduction
 
 This section provides detailed information about the available API endpoints for interacting with the `Product` resource.
 
-## Endpoints
+### Endpoints
 
-### 1. Get All Products
+#### 1. Get All Products
 
 **Endpoint**: `GET /api/products`  
 **Description**: Fetch a list of all products.  
@@ -15,7 +15,7 @@ This section provides detailed information about the available API endpoints for
 ```bash
 http://pawtopia.sytes.net/api/products
 ```
-#### Example Response:
+##### Example Response:
 
 ```json
 [
@@ -38,7 +38,7 @@ http://pawtopia.sytes.net/api/products
 ]
 ```
 
-### 2. Get Product by ID
+#### 2. Get Product by ID
 
 **Endpoint**: `GET /api/products/{id}`  
 **Description**: Fetch a specific product by its ID.  
@@ -47,7 +47,7 @@ http://pawtopia.sytes.net/api/products
 http://pawtopia.sytes.net/api/products/{id}
 ```
 
-#### Example Response:
+##### Example Response:
 
 ```json
 {
@@ -60,9 +60,9 @@ http://pawtopia.sytes.net/api/products/{id}
 }
 ```
 
-## Implementation Details
+### Implementation Details
 
-### Controller: `ProductApiController`
+#### Controller: `ProductApiController`
 
 The `ProductApiController` is responsible for handling API requests related to products. It is located in the `app/Http/Controllers/Api` directory.
 
@@ -77,7 +77,7 @@ The `ProductApiController` is responsible for handling API requests related to p
    - Returns a JSON response using `ProductResource`.
    - Throws a `ModelNotFoundException` if the product does not exist.
 
-### Routes
+#### Routes
 
 The API routes are defined in `routes/api.php`:
 
