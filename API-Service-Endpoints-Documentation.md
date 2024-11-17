@@ -19,48 +19,42 @@ http://pawtopia.sytes.net/api/products
 
 ```json
 [
-    {
-        "id": 1,
-        "name": "Dog Food",
-        "price": 20.99,
-        "category": "Food",
-        "created_at": "2024-11-14T12:00:00Z",
-        "updated_at": "2024-11-14T12:00:00Z"
-    },
-    {
-        "id": 2,
-        "name": "Cat Toy",
-        "price": 5.99,
-        "category": "Toys",
-        "created_at": "2024-11-14T12:00:00Z",
-        "updated_at": "2024-11-14T12:00:00Z"
-    }
+  {
+    "id": 11,
+    "name": "Taste of the Wild - Pacific Stream",
+    "description": "Grain-free dog food with plenty of fresh salmon as the sole source of animal protein, with highly-digestible sweet potato and ideal even for more sensitive dogs. Made in the USA",
+    "price": 18.19,
+    "image": "https://storage.googleapis.com/pawtopia-bucket/6739267155d45.png",
+    "category": "Food",
+    "species": "Dog",
+    "link": "http://pawtopia.sytes.net/products/11"
+  },
+  {
+    "id": 12,
+    "name": "Trixe Natura Small Pet House",
+    "description": "Small pet hutch made from weather-resistent, varnished pine wood with a removable base tray. Ideal for use outdoors in a run.",
+    "price": 69.98,
+    "image": "https://storage.googleapis.com/pawtopia-bucket/67392989d64ba.png",
+    "category": "Hutches",
+    "species": "Small Pet",
+    "link": "http://pawtopia.sytes.net/products/12"
+  }
 ]
 ```
 
-#### 2. Get Product by ID
+## Implementation Details
 
-**Endpoint**: `GET /api/products/{id}`  
-**Description**: Fetch a specific product by its ID.  
+### Additional Information
 
-```bash
-http://pawtopia.sytes.net/api/products/{id}
-```
+#### Image Hosting
 
-##### Example Response:
+- All product images are uploaded to a Google Cloud Storage bucket named `pawtopia-bucket`.
+- The images are **publicly accessible**, ensuring that users and clients can retrieve them without any authentication.
 
-```json
-{
-    "id": 1,
-    "name": "Dog Food",
-    "price": 20.99,
-    "category": "Food",
-    "created_at": "2024-11-14T12:00:00Z",
-    "updated_at": "2024-11-14T12:00:00Z"
-}
-```
+#### Direct Product Links
 
-### Implementation Details
+- The `link` attribute in the product data provides a direct URL to the product's page on the website.
+- This allows for seamless navigation from the API data to the web interface for more detailed information.
 
 #### Controller: `ProductApiController`
 
@@ -83,5 +77,4 @@ The API routes are defined in `routes/api.php`:
 
 ```php
 Route::get('/products', 'App\Http\Controllers\Api\ProductApiController@index')->name('api.product.index');
-Route::get('/products/{id}', 'App\Http\Controllers\Api\ProductApiController@show')->name('api.product.show');
 ```
