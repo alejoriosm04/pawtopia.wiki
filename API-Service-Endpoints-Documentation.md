@@ -66,11 +66,6 @@ The `ProductApiController` is responsible for handling API requests related to p
    - Retrieves all products from the database.
    - Returns a JSON response using `ProductResource`.
 
-2. **show($id)**:
-   - Fetches a specific product by its ID.
-   - Returns a JSON response using `ProductResource`.
-   - Throws a `ModelNotFoundException` if the product does not exist.
-
 #### Routes
 
 The API routes are defined in `routes/api.php`:
