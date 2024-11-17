@@ -49,7 +49,7 @@ http://pawtopia.sytes.net/api/products
 #### Image Hosting
 
 - All product images are uploaded to a Google Cloud Storage bucket named `pawtopia-bucket`.
-- The images are **publicly accessible**, ensuring that users and clients can retrieve them without any authentication.
+- The images are **publicly accessible**.
 
 #### Direct Product Links
 
