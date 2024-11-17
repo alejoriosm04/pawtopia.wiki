@@ -56,7 +56,7 @@ http://pawtopia.sytes.net/api/products
 - The `link` attribute in the product data provides a direct URL to the product's page on the website.
 - This allows for seamless navigation from the API data to the web interface for more detailed information.
 
-#### Controller: `ProductApiController`
+### Controller: `ProductApiController`
 
 The `ProductApiController` is responsible for handling API requests related to products. It is located in the `app/Http/Controllers/Api` directory.
 
